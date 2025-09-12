@@ -23,7 +23,7 @@ class VehicleDetectionApp:
     def __init__(self, root):
         self.root = root
         self.root.title("Sistem Deteksi Kendaraan - Dishub Kota Bandung 2025")
-        self.root.geometry("1400x900")
+        self.root.geometry("1200x800")
         # self.root.geometry("1600x1000")
         self.root.configure(bg="#f0f0f0")
         
