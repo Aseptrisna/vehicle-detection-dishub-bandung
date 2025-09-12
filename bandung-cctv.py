@@ -154,7 +154,7 @@ class VehicleDetectionApp:
         self.lbl_count_right = self.create_stat_label(total_stats_frame, "Kanan: 0", "#e74c3c")
         self.lbl_count_total = self.create_stat_label(total_stats_frame, "Total: 0", "#2c3e50", bold=True)
         self.lbl_avg_speed = self.create_stat_label(total_stats_frame, "Rata-rata Kecepatan: 0 km/h", "#2c3e50")
-        self.lbl_congestion = self.create_stat_label(total_stats_frame, "Tingkat Kemacetan: 0%", "#2c3e50")
+        # self.lbl_congestion = self.create_stat_label(total_stats_frame, "Tingkat Kemacetan: 0%", "#2c3e50")
 
         # Statistik per Jenis Kendaraan
         type_stats_frame = tk.LabelFrame(right_frame, text="STATISTIK PER JENIS KENDARAAN", 

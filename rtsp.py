@@ -4,7 +4,7 @@ import threading
 import queue
 
 # --- Konfigurasi ---
-RTSP_URL = 'rtsp://indosat:B4ndu6$2025@atcs-dishub.bandung.go.id:9103/Streaming/Channels/1401'  # Ganti dengan URL RTSP stream Anda
+RTSP_URL = ''  # Ganti dengan URL RTSP stream Anda
 MODEL_NAME = 'yolov8n.pt'          # Model YOLO yang akan digunakan (n=nano, s=small, m=medium, l=large)
 CONFIDENCE_THRESHOLD = 0.5         # Ambang batas kepercayaan untuk deteksi
 TARGET_CLASSES = [2, 3, 5, 7]      # Kelas yang ingin dideteksi (2: mobil, 3: motor, 5: bus, 7: truk)
